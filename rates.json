@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:36:18.887Z",
+  "updatedAt": "2026-12-25T23:44:48.078Z",
   "checkin": "2026-12-25",
   "checkout": "2026-12-26",
   "results": [
@@ -21,14 +21,14 @@
       "name": "Goibibo",
       "url": "https://www.goibibo.com/hotels/hotels-in-hyderabad-ct/?check_in=20261225&check_out=20261226&nearby=Kondapur&r=1-2-0",
       "price": null,
-      "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.goibibo.com/hotels/hotels-in-hyderabad-ct/?check_in=20261225&check_out=20261226&nearby=Kondapur&r=1-2-0\nCall log:\n  - navigating to \"https://www.goibibo.com/hotels/hotels-in-hyderabad-ct/?check_in=20261225&check_out=20261226&nearby=Kondapur&r=1-2-0\", waiting until \"domcontentloaded\"\n"
+      "error": "page.goto: Navigation to \"https://www.goibibo.com/hotels/hotels-in-hyderabad-ct/?check_in=20261225&check_out=20261226&nearby=Kondapur&r=1-2-0\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://www.goibibo.com/hotels/hotels-in-hyderabad-ct/?check_in=20261225&check_out=20261226&nearby=Kondapur&r=1-2-0\", waiting until \"domcontentloaded\"\n"
     },
     {
       "site": "oyo",
       "name": "OYO",
       "url": "https://www.oyorooms.com/search?location=Kondapur%2C%20Hyderabad&checkin=2026-12-25&checkout=2026-12-26&guests=2&rooms=1",
       "price": null,
-      "error": "page.goto: Navigation to \"https://www.oyorooms.com/search?location=Kondapur%2C%20Hyderabad&checkin=2026-12-25&checkout=2026-12-26&guests=2&rooms=1\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://www.oyorooms.com/search?location=Kondapur%2C%20Hyderabad&checkin=2026-12-25&checkout=2026-12-26&guests=2&rooms=1\", waiting until \"domcontentloaded\"\n"
+      "error": "page.goto: Navigation to \"https://www.oyorooms.com/search?location=Kondapur%2C%20Hyderabad&checkin=2026-12-25&checkout=2026-12-26&guests=2&rooms=1\" is interrupted by another navigation to \"https://www.goibibo.com/hotels/hotels-in-hyderabad-ct/?check_in=20261225&check_out=20261226&nearby=Kondapur&r=1-2-0\"\nCall log:\n  - navigating to \"https://www.oyorooms.com/search?location=Kondapur%2C%20Hyderabad&checkin=2026-12-25&checkout=2026-12-26&guests=2&rooms=1\", waiting until \"domcontentloaded\"\n"
     }
   ]
 }
